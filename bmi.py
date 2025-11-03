@@ -11,7 +11,7 @@ def calculate_bmi2(height, weight):
     print(bmi)
     if bmi < 18.5:
         print("underweight")
-    elif bmi <= 25.0:
+    elif bmi <= 25.0 and bmi > 18.5:
         print("normal weight")
     else:
         print("overweight")
